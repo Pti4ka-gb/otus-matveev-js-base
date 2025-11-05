@@ -22,7 +22,7 @@ document.addEventListener('DOMContentLoaded', function() {
             
             // Если параграфов больше 3, удаляем первый
             const allParagraphs = paragraphsContainer.querySelectorAll('p');
-            if (allParagraphs.length > 3) {
+            if (allParagraphs.length > 3)  {
                 paragraphsContainer.removeChild(allParagraphs[0]);
             }
             
